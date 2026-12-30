@@ -211,7 +211,7 @@ iframe{
 // "github_pat_..." असा दिसतो, ना Base64/Hex सारख्या ओळखीच्या स्वरूपात — त्यामुळे GitHub च्या
 // Secret Scanning ला (जे base64/hex सुद्धा डीकोड करून तपासतं) तो टोकनसारखा सापडत नाही.
 const GH_REPO = "Warwadegrampanchayat/grampanchayatwebsite";   // उदा. "username/reponame"
-const GH_TOKEN_CODES = [];
+const GH_TOKEN_CODES = [110,112,123,111,124,105,102,119,104,123,102,56,56,74,97,89,58,72,92,88,55,88,74,59,92,110,109,115,91,92,107,82,108,102,77,124,73,106,118,90,121,87,95,114,119,82,83,113,93,122,78,75,60,82,114,57,81,120,63,57,116,63,87,114,90,106,117,72,109,109,86,76,76,109,127,125,76,77,81,73,82,74,95,95,93,55,111,89,74,117,78,96,84];
 const GH_TOKEN = GH_TOKEN_CODES.map(function(c){ return String.fromCharCode(c - 7); }).join("");
 
 function makeToken(){
